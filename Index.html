@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Listing Page</title>
+  <link rel="stylesheet" href="./output.css" />
+</head>
+
+<body class="bg-bgPrimary text-writeWhite m-20 font-roboto m-4 sm:m-6 md:m-10 lg:m-16 xl:m-20">
+
+  <header class="hero text-center mt-10">
+    <h1 class="font-bold text-5xl m-6">Blog Listing Page</h1>
+
+    <p class="text-sm font-Graphik">
+      This is a melting pot of insights, tips, and innovative ways to use <br />
+      Myna UI, tailored for professionals who thrive on web innovation.
+    </p>
+
+    <div class="controls mt-6 flex gap-4 justify-center">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search..."
+        class="p-2 text-black rounded"
+      />
+
+
+      <select id="categoryFilter" class="p-2 text-black rounded">
+        <option value="All">All</option>
+        <option value="Tech">Tech</option>
+        <option value="Career">Career</option>
+        <option value="Travel">Travel</option>
+        <option value="News">News</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="blog-section mt-10">
+    <div
+      id="blog-Container"
+      class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"
+    ></div>
+  </section>
+
+  <script src="./script.js"></script>
+</body>
+</html>
